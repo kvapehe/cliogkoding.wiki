@@ -1,4 +1,3 @@
-Welcome to the cliogkoding wiki!
 # Notis. Denne er levert som innlevering i inspera. 
 Tanken med denne dynamiske siden er å rette en del skrivefeil og evt legge til flere eksempler under script.
 Det er siden på github som er den aktive og mest oppdaterte til enhver tid, og det er som hjelpt til den innleverte versjonen.
